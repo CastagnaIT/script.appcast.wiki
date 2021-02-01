@@ -1,3 +1,5 @@
+_**STILL IN WIP - TEMPORARY WIKI DOCUMENTATION**_
+
 ## How to create a new DIAL app for audio/video cast
 
 Go to the `resources/lib/apps/` folder, and copy `dial_app_test` folder to a new folder in the same path,
